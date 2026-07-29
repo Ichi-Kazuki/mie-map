@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="みえマプ">
+  <rect width="64" height="64" rx="18" fill="#236B3D"/>
+  <path d="M18 22.5c0-7.5 6.2-13.5 14-13.5s14 6 14 13.5C46 34.3 32 49 32 49S18 34.3 18 22.5Z" fill="#fff"/>
+  <circle cx="32" cy="23" r="7" fill="#E88A16"/>
+  <circle cx="46" cy="47" r="8" fill="#E88A16" stroke="#fff" stroke-width="4"/>
+</svg>

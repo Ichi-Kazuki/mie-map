@@ -1,0 +1,23 @@
+[
+  {
+    "id": "entrance-a-1f",
+    "facilityId": "tif-glass",
+    "floorId": "floor-1",
+    "nodeId": "n-1f-entrance",
+    "name": "バリアフリー入口 A"
+  },
+  {
+    "id": "elevator-hall-1f",
+    "facilityId": "tif-glass",
+    "floorId": "floor-1",
+    "nodeId": "n-1f-elevator",
+    "name": "1F エレベーターホール"
+  },
+  {
+    "id": "elevator-hall-2f",
+    "facilityId": "tif-glass",
+    "floorId": "floor-2",
+    "nodeId": "n-2f-elevator",
+    "name": "2F エレベーターホール"
+  }
+]

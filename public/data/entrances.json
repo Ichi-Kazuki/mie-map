@@ -1,0 +1,11 @@
+[
+  {
+    "id": "entrance-a",
+    "name": "バリアフリー入口 A",
+    "checkpointId": "entrance-a-1f",
+    "latitude": 35.67661,
+    "longitude": 139.7649,
+    "stepFree": true,
+    "verified": false
+  }
+]

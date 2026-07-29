@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "n-1f-entrance",
+      "floorId": "floor-1",
+      "x": -4.7,
+      "y": 0,
+      "z": 2.1
+    },
+    {
+      "id": "n-1f-corridor",
+      "floorId": "floor-1",
+      "x": -0.2,
+      "y": 0,
+      "z": 0.1
+    },
+    {
+      "id": "n-1f-information",
+      "floorId": "floor-1",
+      "x": -1.2,
+      "y": 0,
+      "z": -1.1
+    },
+    {
+      "id": "n-1f-elevator",
+      "floorId": "floor-1",
+      "x": 1.6,
+      "y": 0,
+      "z": -1.05
+    },
+    {
+      "id": "n-2f-elevator",
+      "floorId": "floor-2",
+      "x": 1.6,
+      "y": 2.45,
+      "z": -1.05
+    },
+    {
+      "id": "n-2f-destination",
+      "floorId": "floor-2",
+      "x": 4.7,
+      "y": 2.45,
+      "z": 2.15
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-entrance-corridor",
+      "from": "n-1f-entrance",
+      "to": "n-1f-corridor",
+      "distanceM": 5.06,
+      "type": "corridor",
+      "accessible": true,
+      "verified": false
+    },
+    {
+      "id": "e-corridor-information",
+      "from": "n-1f-corridor",
+      "to": "n-1f-information",
+      "distanceM": 1.56,
+      "type": "corridor",
+      "accessible": true,
+      "verified": false
+    },
+    {
+      "id": "e-corridor-elevator",
+      "from": "n-1f-corridor",
+      "to": "n-1f-elevator",
+      "distanceM": 2.14,
+      "type": "corridor",
+      "accessible": true,
+      "verified": false
+    },
+    {
+      "id": "e-elevator-up",
+      "from": "n-1f-elevator",
+      "to": "n-2f-elevator",
+      "distanceM": 2.45,
+      "type": "elevator",
+      "accessible": true,
+      "verified": false
+    },
+    {
+      "id": "e-elevator-destination",
+      "from": "n-2f-elevator",
+      "to": "n-2f-destination",
+      "distanceM": 4.46,
+      "type": "corridor",
+      "accessible": true,
+      "verified": false
+    }
+  ]
+}

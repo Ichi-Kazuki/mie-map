@@ -1,0 +1,21 @@
+{
+  "status": "prototype-only",
+  "items": [
+    {
+      "id": "prototype-geometry",
+      "type": "generated-demo",
+      "rightsHolder": "みえマプMVP",
+      "scope": "UI検証のみ",
+      "source": "実在施設の図面・写真・3Dモデルは未使用",
+      "expiresAt": null
+    },
+    {
+      "id": "osm-basemap",
+      "type": "map-data",
+      "rightsHolder": "OpenStreetMap contributors",
+      "scope": "屋外デモ地図",
+      "source": "https://www.openstreetmap.org/copyright",
+      "expiresAt": null
+    }
+  ]
+}

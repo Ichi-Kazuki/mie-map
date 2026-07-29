@@ -1,0 +1,37 @@
+[
+  {
+    "id": "nursing-room-2f",
+    "name": "授乳室・おむつ交換スペース",
+    "floorId": "floor-2",
+    "category": "baby",
+    "nodeId": "n-2f-destination"
+  },
+  {
+    "id": "accessible-toilet-2f",
+    "name": "バリアフリートイレ",
+    "floorId": "floor-2",
+    "category": "toilet",
+    "nodeId": "n-2f-destination"
+  },
+  {
+    "id": "information-1f",
+    "name": "ガラス棟 案内所",
+    "floorId": "floor-1",
+    "category": "information",
+    "nodeId": "n-1f-information"
+  },
+  {
+    "id": "barrier-free-entrance-a",
+    "name": "バリアフリー入口 A",
+    "floorId": "floor-1",
+    "category": "entrance",
+    "nodeId": "n-1f-entrance"
+  },
+  {
+    "id": "glass-lounge-2f",
+    "name": "ガラス棟ラウンジ（デモ）",
+    "floorId": "floor-2",
+    "category": "spot",
+    "nodeId": "n-2f-destination"
+  }
+]

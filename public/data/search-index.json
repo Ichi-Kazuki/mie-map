@@ -1,0 +1,22 @@
+[
+  {
+    "poiId": "nursing-room-2f",
+    "terms": ["授乳室", "じゅにゅうしつ", "ベビールーム", "おむつ"]
+  },
+  {
+    "poiId": "accessible-toilet-2f",
+    "terms": ["バリアフリートイレ", "多目的トイレ", "だれでもトイレ"]
+  },
+  {
+    "poiId": "information-1f",
+    "terms": ["案内所", "インフォメーション", "受付"]
+  },
+  {
+    "poiId": "barrier-free-entrance-a",
+    "terms": ["入口", "エントランス", "バリアフリー入口"]
+  },
+  {
+    "poiId": "glass-lounge-2f",
+    "terms": ["ラウンジ", "休憩", "ベンチ"]
+  }
+]

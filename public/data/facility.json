@@ -1,0 +1,18 @@
+{
+  "id": "tif-glass",
+  "name": "東京国際フォーラム ガラス棟",
+  "mode": "prototype",
+  "coordinateSystem": {
+    "unit": "meter",
+    "axes": {
+      "x": "east",
+      "y": "up",
+      "z": "north"
+    },
+    "origin": {
+      "latitude": 35.67661,
+      "longitude": 139.7649
+    }
+  },
+  "notice": "MVP検証用データです。現地移動には使用できません。"
+}

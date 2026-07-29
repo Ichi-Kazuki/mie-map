@@ -1,0 +1,11 @@
+{
+  "facilityId": "tif-glass",
+  "datasetVersion": "2026.07.1-demo",
+  "publishedAt": "2026-07-29T00:00:00+09:00",
+  "verifiedAt": "2026-07-29",
+  "reviewDueAt": "2026-08-29",
+  "verifiedBy": "mvp-prototype",
+  "status": "draft",
+  "minimumAppVersion": "0.1.0",
+  "checksums": {}
+}

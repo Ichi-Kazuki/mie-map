@@ -1,0 +1,18 @@
+{
+  "name": "みえマプ",
+  "short_name": "みえマプ",
+  "description": "ベビーカーで迷わない施設ナビゲーション",
+  "lang": "ja",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F7F2",
+  "theme_color": "#236B3D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

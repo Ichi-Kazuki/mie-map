@@ -1,0 +1,14 @@
+[
+  {
+    "id": "floor-1",
+    "label": "1F",
+    "elevationM": 0,
+    "publicArea": true
+  },
+  {
+    "id": "floor-2",
+    "label": "2F",
+    "elevationM": 2.45,
+    "publicArea": true
+  }
+]
