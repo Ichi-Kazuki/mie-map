@@ -9,6 +9,9 @@
     "dev": "vinext dev",
     "build": "vinext build",
     "start": "vinext start",
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "deploy:preview": "npm run build && wrangler versions upload",
     "test": "npm run build && node --test tests/rendered-html.test.mjs tests/data-contract.test.mjs",
     "test:e2e": "npm test",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
